@@ -682,7 +682,7 @@ Sebagian peneliti berpendapat bahwa fenomena tersebut hanyalah hasil dari kesala
 
 Kelompok lain percaya bahwa Celengan Rindu memiliki kemampuan menyimpan fragmen pengalaman yang tidak dapat dijelaskan melalui teori psikologi biasa.
 
-Tidak ada kesimpulan yang diterima semua pihak.
+Tidak ada kesimpulan yang diterima semua pihak {k4mu_h3b4t.
 
 ## **11.2 Teori bahwa Mahesa bukan penemu pertama**
 
